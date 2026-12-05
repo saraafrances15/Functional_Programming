@@ -1,0 +1,4 @@
+"Ana"
+[Desc "Clase", Type Work, EventDate (D (10,December,2026) True), EventTime (Time (Just (10,0)) Nothing (Just 60)), Participants ["Ana"], Repetitions Punctual]
+esto no es un evento
+[Desc "Lectura", Type Private, EventTime (Time Nothing Nothing (Just 45)), Participants ["Ana"], Repetitions Punctual]
